@@ -9,7 +9,7 @@
 <table align="center" style="border:none">
     <tr>
         <td align="center" style="border:none">
-            <a href="mailto:1727369245@qq.com">
+            <a href="mailto:lythiheu@outlook.com">
                 <img src="https://img.shields.io/badge/Email-1727369245%40qq.com-black?style=flat-square&logo=gmail&logoColor=white&color=2e003e" />
             </a>
         </td>
